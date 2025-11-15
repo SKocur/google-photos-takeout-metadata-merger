@@ -1,0 +1,6 @@
+merged-output/
+.idea/
+.kotlin/
+.gradle/
+**/build/**
+.DS_Store**
